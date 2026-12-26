@@ -5,7 +5,7 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=4.14.357-openela-aartzz
+kernel.string=4.14.357-openela-nwrkyde
 do.devicecheck=0
 do.modules=0
 do.systemless=0
@@ -43,7 +43,7 @@ dump_boot; # use split_boot to skip ramdisk unpack, e.g. for devices with init_b
 
 ui_print " ";
 ui_print "##############################################";
-ui_print "  Maintainer: aartzz";
+ui_print "  Maintainer: nwrkyde";
 ui_print "  Credits to: rsuntk, OrkGabb";
 ui_print " ";
 ui_print "  Fork of upstream kernel by rsuntk for SM-M325";
